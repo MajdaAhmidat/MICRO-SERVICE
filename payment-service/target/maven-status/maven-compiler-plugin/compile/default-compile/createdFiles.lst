@@ -1,0 +1,10 @@
+com\cinema\payment\client\ReservationServiceClient.class
+com\cinema\payment\exception\GlobalExceptionHandler.class
+com\cinema\payment\model\StatutPaiement.class
+com\cinema\payment\model\Paiement.class
+com\cinema\payment\PaymentServiceApplication.class
+com\cinema\payment\dto\PaiementDTO.class
+com\cinema\payment\service\PaiementService.class
+com\cinema\payment\repository\PaiementRepository.class
+com\cinema\payment\controller\PaiementController.class
+com\cinema\payment\dto\ReservationDTO.class
